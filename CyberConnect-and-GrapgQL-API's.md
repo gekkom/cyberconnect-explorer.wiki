@@ -7,10 +7,18 @@ ethereumAddress: String
 
 event(success/failure)
 
-## Following & Followers List
+## Getting an Address identity
+ 
+It includes user Follower, Following and friends List. 
 
 ### Request: 
 ethereumAddress: String
+
+NumberOfFirstFollowers: Int (optional)
+
+NumberOfFirstFollowings: Int (optional)
+
+NumberOfFirstFriends: Int (optional)
 
 
 ### Response(Example):
@@ -18,40 +26,123 @@ ethereumAddress: String
   "data": {
     "identity": {
       "address": "0x8ddd03b89116ba89e28ef703fe037ff77451e38e",
-      "followingCount": 6,
-      "followerCount": 3,
+      "domain": "zhimao.eth",
+      "ens": "zhimao.eth",
+      "social": {
+        "twitter": ""
+      },
+      "avatar": "https://lh3.googleusercontent.com/qsxnWQWDdIUW67jNYMSmVIbDQri367mRucU7dELJTG0hGBgy11UoaSYLAixy7vnuUqJhg7yhgW5fybts2gmcJd5dQcA7MYgXjRF0Qw=s128",
+      "joinTime": "2021-06-15T23:05:20Z",
+      "followerCount": 2431,
+      "followingCount": 62,
       "followers": {
+        "pageInfo": {
+          "startCursor": "0",
+          "endCursor": "2",
+          "hasNextPage": true,
+          "hasPreviousPage": false
+        },
         "list": [
           {
-            "address": "0xebed0bf2701e905b4c576b3dc943d797bac226ed"
+            "address": "0x002556d2ff1766dc2dcfe95c3066745c0eb2d885",
+            "domain": "iamgood.eth",
+            "ens": "iamgood.eth",
+            "avatar": "",
+            "alias": "",
+            "namespace": "CyberConnect",
+            "lastModifiedTime": "2021-12-20T13:08:23Z"
           },
           {
-            "address": "0xc47aa859fa329496db6d498165da7e0b1fe13430"
+            "address": "0x0029566ff9fea60fb57c8f27bf631384fef2bccf",
+            "domain": "",
+            "ens": "",
+            "avatar": "",
+            "alias": "",
+            "namespace": "CyberConnect",
+            "lastModifiedTime": "2021-12-14T15:45:33Z"
           },
           {
-            "address": "0x9dd481d6c1656816bfd564151e29d57e041d2c8f"
+            "address": "0x00308e305251a726477ee87d6d2f13911c883f88",
+            "domain": "",
+            "ens": "",
+            "avatar": "",
+            "alias": "",
+            "namespace": "CyberConnect",
+            "lastModifiedTime": "2021-12-14T04:56:25Z"
           }
         ]
       },
       "followings": {
+        "pageInfo": {
+          "startCursor": "0",
+          "endCursor": "2",
+          "hasNextPage": true,
+          "hasPreviousPage": false
+        },
         "list": [
           {
-            "address": "0x8faf912cd1ee33a64870de62d0bab4cc3a84001a"
+            "address": "0x01eacadf51ff60916157e32a58f640fe854e530f",
+            "domain": "kayci.eth",
+            "ens": "kayci.eth",
+            "avatar": "",
+            "alias": "",
+            "namespace": "CyberChat",
+            "lastModifiedTime": "2021-11-18T01:56:24Z"
           },
           {
-            "address": "0xebf02c6e12c3ee119abba161c40bfeead0a06b15"
+            "address": "0x03027d7312e7fb96447067ab5590de0ca1c4bf62",
+            "domain": "showmenft.eth",
+            "ens": "showmenft.eth",
+            "avatar": "https://lh3.googleusercontent.com/moxjkj_FdHZ0tY_Q6ylPKPEj_b8TxjgKgW6x6hzR_6eR2hZQQOvx4uzvgFKosNCTBUCzeloNCqLNGY8I0QZTHHkDAo6c1nJ0T1rj=s128",
+            "alias": "",
+            "namespace": "CyberConnect",
+            "lastModifiedTime": "2021-12-18T09:59:26Z"
           },
           {
-            "address": "0x1b2965dc3b1697dd10b7126ec7393d79cda2cf91"
+            "address": "0x04048239f7c525989022e0dc7f988565dedcd1e4",
+            "domain": "",
+            "ens": "",
+            "avatar": "",
+            "alias": "",
+            "namespace": "CyberChat",
+            "lastModifiedTime": "2021-11-18T01:56:17Z"
+          }
+        ]
+      },
+      "friends": {
+        "pageInfo": {
+          "startCursor": "0",
+          "endCursor": "2",
+          "hasNextPage": true,
+          "hasPreviousPage": false
+        },
+        "list": [
+          {
+            "address": "0x0724b23bf45d7cb81c128681ec17d2e98eb9b0f2",
+            "domain": "yoyojin.eth",
+            "ens": "yoyojin.eth",
+            "avatar": "https://lh3.googleusercontent.com/uGXAYLgM5B6fSAsLKD6vp4KTQbjdN5OXbpzssVk_ZYO8qf24a3OrJsD3qxppbyq5VTt7r0U7V2J3X5nAe44M6Gy_bu-QITgSKDAT=s128",
+            "alias": "",
+            "namespace": "CyberConnect",
+            "lastModifiedTime": "2021-12-24T02:26:04Z"
           },
           {
-            "address": "0xef6d69922bc2d038cb508086846524f8011c4a74"
+            "address": "0x0aa5973f2614dccfbe53c8273da22502d7e4fbd5",
+            "domain": "1pay.eth",
+            "ens": "1pay.eth",
+            "avatar": "https://lh3.googleusercontent.com/ErzzE3yOWC6hP4YJTxfSuonFJtXwJBXXmLQNYXx0AGf7u9EvX0hqMssnvZekKOlg8tBJs1zqTAdcn6JWI2D0zomPtNqzQOM4Mw9e=s128",
+            "alias": "",
+            "namespace": "CyberConnect",
+            "lastModifiedTime": "2021-12-18T10:05:51Z"
           },
           {
-            "address": "0xc47aa859fa329496db6d498165da7e0b1fe13430"
-          },
-          {
-            "address": "0x8891075a34b58a53dddf50b8e200211ff470a580"
+            "address": "0x115df6f4f46c6dc5118717ebc5d94197182bd1b4",
+            "domain": "xibeijia.eth",
+            "ens": "xibeijia.eth",
+            "avatar": "",
+            "alias": "",
+            "namespace": "CyberChat",
+            "lastModifiedTime": "2021-12-02T07:51:38Z"
           }
         ]
       }
