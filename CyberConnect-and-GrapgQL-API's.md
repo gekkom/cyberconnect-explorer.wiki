@@ -74,3 +74,7 @@ ethereumAddress: String
   }
 }
 ```
+
+### Resources
+
+[https://docs.cyberconnect.me/](https://docs.cyberconnect.me/)
