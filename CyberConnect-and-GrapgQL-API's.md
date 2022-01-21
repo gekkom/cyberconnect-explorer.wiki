@@ -437,6 +437,53 @@ fromAddress: String (optinal)
 }
 ```
 
+## Rankings
+
+### Request:
+
+fromAddress: String (optinal)
+
+numberOfFirstRankings: Int
+
+### Response:
+```
+{
+  "data": {
+    "rankings": {
+      "result": "",
+      "data": {
+        "pageInfo": {
+          "startCursor": "0",
+          "endCursor": "1",
+          "hasNextPage": true,
+          "hasPreviousPage": false
+        },
+        "list": [
+          {
+            "address": "0x148d59faf10b52063071eddf4aaf63a395f2d41c",
+            "domain": "cyberlab.eth",
+            "ens": "cyberlab.eth",
+            "followerCount": 12261,
+            "isP10": true,
+            "isFollowing": true,
+            "avatar": ""
+          },
+          {
+            "address": "0xebed0bf2701e905b4c576b3dc943d797bac226ed",
+            "domain": "pisofa.eth",
+            "ens": "pisofa.eth",
+            "followerCount": 10043,
+            "isP10": false,
+            "isFollowing": true,
+            "avatar": ""
+          }
+        ]
+      }
+    }
+  }
+}
+```
+
 ### Resources
 
 * [https://docs.cyberconnect.me/](https://docs.cyberconnect.me/)
