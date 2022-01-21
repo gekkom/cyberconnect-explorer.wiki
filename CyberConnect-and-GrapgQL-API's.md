@@ -1,3 +1,10 @@
+### Follow/UnFollow 
+
+### Request: 
+ethereumAddress: String
+
+### Response: event(success/failure)
+
 ## Following & Followers List
 
 ### Request: 
@@ -77,4 +84,4 @@ ethereumAddress: String
 
 ### Resources
 
-[https://docs.cyberconnect.me/](https://docs.cyberconnect.me/)
+* [https://docs.cyberconnect.me/](https://docs.cyberconnect.me/)
