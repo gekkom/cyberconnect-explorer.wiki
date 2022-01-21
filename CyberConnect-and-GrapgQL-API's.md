@@ -287,6 +287,156 @@ toAddress: String
 }
 ```
 
+## Popular
+
+### Request:
+
+fromAddress: String (optional)
+
+numberOfFirstPopular: Int (optional)
+
+tags: List(Tag)
+```
+enum Tag {
+PLAZA
+FEATURED
+NFTMARKET
+}
+```
+
+### Response:
+```
+{
+  "data": {
+    "popular": {
+      "pageInfo": {
+        "startCursor": "0",
+        "endCursor": "1",
+        "hasNextPage": true,
+        "hasPreviousPage": false
+      },
+      "list": [
+        {
+          "address": "0x148d59faf10b52063071eddf4aaf63a395f2d41c",
+          "domain": "cyberlab.eth",
+          "ens": "",
+          "recommendationReason": "CyberConnectHQ",
+          "followerCount": 13127,
+          "isFollowing": true,
+          "avatar": "https://images.cybertino.io/cyberconnect_logo"
+        },
+        {
+          "address": "0xd8da6bf26964af9d7eed9e03e53415d37aa96045",
+          "domain": "vitalik.eth",
+          "ens": "",
+          "recommendationReason": "Ethereum Founder Vitalik Buterin",
+          "followerCount": 10436,
+          "isFollowing": true,
+          "avatar": "https://lh3.googleusercontent.com/GSQxz8zAPM93ECC9DKknywfFp0JALYzSsixun1eaKDn56_Or1omalzZ9KgzmWi0uZBCSd5XJ7jMnOxsUCR7ZpHPgzjelSiB-TayaA8E=s128"
+        }
+      ]
+    }
+  }
+}
+```
+
+## Featured
+
+### Request:
+
+fromAddress: String (optinal)
+
+### Response:
+```
+{
+  "data": {
+    "featured": [
+      {
+        "address": "0xabc7eba2d69ebe231441bbebb3489eef3b6ae4e9",
+        "domain": "nikkor.eth",
+        "ens": "",
+        "recommendationReason": "Chinese Crypto KOL",
+        "followerCount": 230,
+        "isFollowing": false,
+        "avatar": "https://lh3.googleusercontent.com/kb09QVdtfAsJ6vaEHfEzw4aaWvrZlAMnovyI6YDpIqAB_gqOVd6gm8S-_6pI2RgNOCB2-D0Ki3T1ilnjen7gpnfk9zWb5xkTT-U9PA=s128"
+      },
+      {
+        "address": "0x6e5cd14de0ad04f4012d057acdb01109a8f7b676",
+        "domain": "",
+        "ens": "",
+        "recommendationReason": "Sismo",
+        "followerCount": 208,
+        "isFollowing": false,
+        "avatar": ""
+      },
+      {
+        "address": "0x03027d7312e7fb96447067ab5590de0ca1c4bf62",
+        "domain": "showmenft.eth",
+        "ens": "",
+        "recommendationReason": "Show Me",
+        "followerCount": 1682,
+        "isFollowing": true,
+        "avatar": "https://lh3.googleusercontent.com/moxjkj_FdHZ0tY_Q6ylPKPEj_b8TxjgKgW6x6hzR_6eR2hZQQOvx4uzvgFKosNCTBUCzeloNCqLNGY8I0QZTHHkDAo6c1nJ0T1rj=s128"
+      },
+      {
+        "address": "0xef8305e140ac520225daf050e2f71d5fbcc543e7",
+        "domain": "fabien.eth",
+        "ens": "",
+        "recommendationReason": "Founder of Snapshot",
+        "followerCount": 2668,
+        "isFollowing": true,
+        "avatar": "https://lh3.googleusercontent.com/R7iNrAYD7iNs1U7uo0mgZ_WPeGpZE2NFv6B7Byjw6lWDogpqRf7TGqsXUbKuujbuXdAeM6C6JAsWItUX6k9smfIZtFWnmFkH7v7j2u0=s128"
+      },
+      {
+        "address": "0x2333a0627873ed9e705934b820c01d6193ab2a67",
+        "domain": "harryz.eth",
+        "ens": "",
+        "recommendationReason": "Co-Founder of Project Galaxy",
+        "followerCount": 482,
+        "isFollowing": false,
+        "avatar": "https://lh3.googleusercontent.com/80ikmjSvWM77r0AAkgdWZjy-Ps4uq3HCexjAhy8nt3LJJV3mlWOTIFpGc9L8VoyuDKXe5JVYWLROKc3AJNDIAALNHQhlcqtLXh4kldo=s128"
+      },
+      {
+        "address": "0xa9b36da931a19a7619b6bd5835a3765dccd7c298",
+        "domain": "bmer19.eth",
+        "ens": "",
+        "recommendationReason": "Co-Founder of Odaily",
+        "followerCount": 359,
+        "isFollowing": false,
+        "avatar": "https://lh3.googleusercontent.com/ZKHGKoG6QjRBoR97gDN4vav3ABc2HXBWFc2jA02fBARUfJZ9JGWUr2CuYccCSVOpSmc1Zvk85RoH0iWYNxiC_RLQe469-gqhpNA1Qw=s128"
+      },
+      {
+        "address": "0x7323b13669028780c6450a620064e30654a5be2c",
+        "domain": "",
+        "ens": "",
+        "recommendationReason": "Impossible Finance",
+        "followerCount": 152,
+        "isFollowing": true,
+        "avatar": ""
+      },
+      {
+        "address": "0x7853eabb6cfa980ebfd27e3f77e69590ea53c0b7",
+        "domain": "bspeak.eth",
+        "ens": "",
+        "recommendationReason": "Japanese Crypto Writer",
+        "followerCount": 1582,
+        "isFollowing": true,
+        "avatar": "https://cdn-ak.f.st-hatena.com/images/fotolife/C/CoffeeTimes/20211214/20211214163720.png"
+      },
+      {
+        "address": "0x07268d7b3e591d2ed547840aeba16d4b70e77777",
+        "domain": "wayn.eth",
+        "ens": "",
+        "recommendationReason": "Co-Founder of Project Galaxy",
+        "followerCount": 480,
+        "isFollowing": false,
+        "avatar": "https://pbs.twimg.com/profile_images/1450994920915759105/Zww-ZbXz_400x400.jpg"
+      }
+    ]
+  }
+}
+```
+
 ### Resources
 
 * [https://docs.cyberconnect.me/](https://docs.cyberconnect.me/)
