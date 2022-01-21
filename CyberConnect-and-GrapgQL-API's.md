@@ -484,6 +484,25 @@ numberOfFirstRankings: Int
 }
 ```
 
+## GetActivationCode
+
+### Request:
+
+address: String
+
+### Response:
+```
+{
+  "data": {
+    "activationCode": {
+      "result": "SUCCESS",
+      "code": "10024970"
+    }
+  }
+}
+
+```
+
 ### Resources
 
 * [https://docs.cyberconnect.me/](https://docs.cyberconnect.me/)
