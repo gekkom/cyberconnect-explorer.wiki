@@ -9,7 +9,7 @@ event(success/failure)
 
 ## Getting an Address identity
  
-It includes user Follower, Following and friends List. 
+It includes user Follower, Following and friends List. Please Note that these lists support pagination(In case you need it)
 
 ### Request: 
 ethereumAddress: String
@@ -156,17 +156,57 @@ NumberOfFirstFriends: Int (optional)
 ### Request: 
 ethereumAddress: String
 
+NumberOfFirstRecommendations: Int (optional)
+
+filter: RecommFilter (optional)
+```
+enum RecommFilter {
+SOCIAL
+NFT
+DEFI
+GAME
+}
+```
+
+
 ### Response(Example):
 
 ```
 {
   "data": {
     "recommendations": {
+      "result": "SUCCESS",
       "data": {
+        "pageInfo": {
+          "startCursor": "0",
+          "endCursor": "2",
+          "hasNextPage": true,
+          "hasPreviousPage": false
+        },
         "list": [
           {
-            "address": "0xe5b65aa09191776efa5b2d200891bba70175bf28",
-            "recommendationReason": "You followed them on Context platform"
+            "address": "0x33e536e1b620f21a6dc02e00a0f6ef7df778a547",
+            "domain": "dilan.eth",
+            "ens": "dilan.eth",
+            "avatar": "",
+            "recommendationReason": "wearehiring.eth also followed them",
+            "followerCount": 16
+          },
+          {
+            "address": "0xf0d6999725115e3ead3d927eb3329d63afaec09b",
+            "domain": "gmoney.eth",
+            "ens": "gmoney.eth",
+            "avatar": "",
+            "recommendationReason": "wearehiring.eth also followed them",
+            "followerCount": 20
+          },
+          {
+            "address": "0x78405afb7a6e124bcd52aa07e1e31c7f1812521d",
+            "domain": "msv.eth",
+            "ens": "msv.eth",
+            "avatar": "",
+            "recommendationReason": "wearehiring.eth also followed them",
+            "followerCount": 24
           }
         ]
       }
