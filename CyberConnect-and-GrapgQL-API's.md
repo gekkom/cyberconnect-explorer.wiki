@@ -51,4 +51,26 @@ ethereumAddress: String
 }
 ```
 
-## Following & Followers List
+## Recommended Following List
+
+### Request: 
+ethereumAddress: String
+
+### Response(Example):
+
+```
+{
+  "data": {
+    "recommendations": {
+      "data": {
+        "list": [
+          {
+            "address": "0xe5b65aa09191776efa5b2d200891bba70175bf28",
+            "recommendationReason": "You followed them on Context platform"
+          }
+        ]
+      }
+    }
+  }
+}
+```
