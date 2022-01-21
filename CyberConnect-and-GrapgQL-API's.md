@@ -250,6 +250,43 @@ toAddress: String
 }
 ```
 
+## FollowStatus
+
+### Request:
+
+fromAddress: String
+
+toAddress: String
+
+### Response:
+```
+{
+  "data": {
+    "followStatus": {
+      "isFollowed": true,
+      "isFollowing": true
+    }
+  }
+}
+```
+
+## FollowingAlias
+
+### Request:
+
+fromAddress: String
+
+toAddress: String
+
+### Response:
+```
+{
+  "data": {
+    "followingAlias": ""
+  }
+}
+```
+
 ### Resources
 
 * [https://docs.cyberconnect.me/](https://docs.cyberconnect.me/)
