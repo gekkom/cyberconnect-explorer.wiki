@@ -3,7 +3,9 @@
 ### Request: 
 ethereumAddress: String
 
-### Response: event(success/failure)
+### Response: 
+
+event(success/failure)
 
 ## Following & Followers List
 
