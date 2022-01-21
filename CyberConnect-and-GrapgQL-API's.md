@@ -215,6 +215,41 @@ GAME
 }
 ```
 
+## Homepage
+
+### Request:
+
+network: String
+
+### Response:
+```
+{
+  "data": {
+    "homePage": {
+      "userCount": 400051,
+      "connectionCount": 21245386
+    }
+  }
+}
+```
+
+## Proof
+
+### Request:
+
+fromAddress: String
+
+toAddress: String
+
+### Response:
+```
+{
+  "data": {
+    "proof": ""
+  }
+}
+```
+
 ### Resources
 
 * [https://docs.cyberconnect.me/](https://docs.cyberconnect.me/)
